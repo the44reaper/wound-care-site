@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>California Wound Experts | Specialized Wound Care for Skilled Nursing &amp; Long-Term Care</title>
+<meta property="og:image" content="https://californiawoundexperts.com/og-image.png">
+<link rel="icon" href="logo.png">
+<meta name="description" content="California Wound Experts provides specialized mobile wound care for skilled nursing and long-term care facilities across California: debridement, I&amp;D, skin substitutes, skin biopsies, dermatology consults and emergency G-tube replacement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#1f6fae; --teal-d:#0f2a42; --teal-l:#dcefff; --sand:#f5f9fd; --coral:#e6308a;
+  --ink:#0f2a42; --muted:#4f6478; --card:#ffffff; --line:#e6ecea; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Lato,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Lato,system-ui,sans-serif;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:.6rem}
+.eyebrow{display:inline-block;font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:.7rem}
+.lead{color:var(--muted);font-size:1.08rem;max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 10px 24px -10px rgba(230,48,138,.7)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-teal{background:var(--teal);color:#fff}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(15,42,66,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:Lato,sans-serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:#fff}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#45a7e0);display:grid;place-items:center}
+.nav ul{display:flex;gap:1.8rem;list-style:none}
+.nav ul a{text-decoration:none;font-weight:700;color:#cfe3f3}
+.nav ul a:hover{color:#7cc6f2}
+.nav .call{padding:.6rem 1.1rem;font-size:.95rem}
+@media(max-width:820px){.nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,#45a7e0 0%,transparent 60%),linear-gradient(160deg,var(--teal-d),var(--teal));color:#fff;padding:90px 0 120px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4rem);margin-bottom:1.2rem}
+.hero h1 em{font-style:italic;color:#7cc6f2}
+.hero p{font-size:1.15rem;opacity:.92;max-width:560px;margin-bottom:2rem}
+.hero .eyebrow{color:#7cc6f2}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:2.4rem;font-size:.92rem;opacity:.9}
+.trust span{display:flex;align-items:center;gap:.45rem}
+.hero-art{position:relative}
+.hero-card{border-radius:50%;padding:0;max-width:380px;margin:0 auto;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.float{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45);display:flex;align-items:center;gap:.7rem;font-weight:600;font-size:.92rem}
+.float small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.f1{left:-24px;bottom:30px}.f2{right:-14px;top:24px}
+.dot{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--teal-l)}
+.wave{position:absolute;bottom:-1px;left:0;width:100%}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-art{max-width:440px;margin:10px auto 0}.f1{left:0}.f2{right:0}}
+
+/* sections */
+section{padding:90px 0}
+.center{text-align:center}.center .lead{margin:0 auto}
+.grid{display:grid;gap:22px}
+.services{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:46px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(31,111,174,.5)}
+.icon{width:54px;height:54px;border-radius:14px;background:var(--teal-l);display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-size:1.25rem;margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.97rem}
+
+.steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:46px;counter-reset:s}
+.step{position:relative;padding:28px;border-radius:var(--r);background:#fff;border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);font-family:Lato,sans-serif;font-weight:700;font-size:1.1rem;width:40px;height:40px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;margin-bottom:16px}
+.step h3{font-size:1.15rem;margin-bottom:.35rem}.step p{color:var(--muted);font-size:.95rem}
+
+.about{background:#fff}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about-visual{border-radius:28px;background:linear-gradient(150deg,var(--teal-l),#fff);aspect-ratio:4/5;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--line)}
+.about-visual .badge{position:absolute;bottom:22px;left:22px;right:22px;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 16px 30px -20px rgba(0,0,0,.35)}
+.about-visual .badge b{font-family:Lato,sans-serif;font-size:1.1rem;display:block}
+.about-visual .badge span{color:var(--muted);font-size:.9rem}
+.checks{list-style:none;margin:24px 0 30px;display:grid;gap:12px}
+.checks li{display:flex;gap:.7rem;align-items:flex-start}
+.checks svg{flex:none;margin-top:3px}
+@media(max-width:900px){.about .wrap{grid-template-columns:1fr}.about-visual{max-width:420px;aspect-ratio:1/1}}
+
+.area{background:linear-gradient(160deg,var(--teal-d),var(--teal));color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.area .lead{color:rgba(255,255,255,.85)}
+.area .eyebrow{color:#7cc6f2}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.45rem .95rem;border-radius:999px;font-size:.92rem}
+@media(max-width:900px){.area{grid-template-columns:1fr;padding:36px 26px}}
+
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info{display:grid;gap:16px;margin-top:28px}
+.info a,.info div{display:flex;gap:14px;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.info b{display:block}.info small{color:var(--muted)}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;display:grid;gap:14px}
+label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,textarea,select{font:inherit;padding:.8rem .95rem;border:1px solid var(--line);border-radius:12px;background:var(--sand)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--teal);border-color:transparent}
+.note{font-size:.8rem;color:var(--muted)}
+@media(max-width:900px){.contact .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#c7d2d1;padding:44px 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer a{color:#fff;text-decoration:none}
+.mobile-call{display:none}
+@media(max-width:640px){.mobile-call{display:flex;position:fixed;bottom:14px;left:14px;right:14px;z-index:60;justify-content:center}body{padding-bottom:76px}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">
+      <img src="logo.png" alt="" width="42" height="42" style="border-radius:50%">
+      California Wound Experts
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Service area</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary call" href="tel:+19175860529">Call (917) 586-0529</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Specialized Wound Care · California</span>
+      <h1>Expert wound care, <em>at the bedside.</em></h1>
+      <p>California Wound Experts brings specialized, evidence-based wound care directly to skilled nursing and long-term care facilities, from complex wounds and skin biopsies to emergency G-tube replacement.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Request services</a>
+        <a class="btn btn-ghost" href="tel:+19175860529">Call (917) 586-0529</a>
+      </div>
+      <div class="trust">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7cc6f2" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Led by a PA-C wound specialist</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7cc6f2" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>Mobile, on-site visits</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7cc6f2" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>G-tube replacement in 2–24 hrs</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-card"><img src="logo.png" alt="California Wound Experts logo" style="width:100%;border-radius:50%"></div>
+      <div class="float f1"><span class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2.2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span><div>Faster healing<small>Debridement &amp; skin subs</small></div></div>
+      <div class="float f2"><span class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2.2"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></span><div>We come to you<small>On-site at your facility</small></div></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#f5f9fd" d="M0 40c240 40 480 40 720 20s480-60 720-20v40H0z"/></svg>
+</section>
+
+<section id="services">
+  <div class="wrap center">
+    <span class="eyebrow">What we treat</span>
+    <h2>Wound, skin &amp; G-tube services</h2>
+    <p class="lead">Everything your residents need, delivered on-site and coordinated with each resident's physician and your nursing team.</p>
+    <div class="grid services" style="text-align:left">
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></div><h3>Comprehensive wound care</h3><p>Assessment and treatment of pressure injuries, diabetic, venous and arterial ulcers, and surgical wounds, with wound debridement and incision &amp; drainage (I&amp;D) at the bedside.</p></div>
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><rect x="3" y="11" width="18" height="8" rx="2"/><path d="M7 11V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v4"/></svg></div><h3>Advanced skin substitutes</h3><p>Appropriate selection and application of skin substitutes to jump-start healing in chronic, stalled wounds.</p></div>
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Emergency G-tube replacement</h3><p>Dislodged or clogged G-tubes replaced within 2–24 hours, with a goal of replacement within 6 hours, avoiding unnecessary ER transfers.</p></div>
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M4 20 20 4M8 4h12v12"/></svg></div><h3>Feeding tube maintenance</h3><p>Routine feeding tube maintenance and scheduled changes performed on-site by our team.</p></div>
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M14.5 4 20 9.5 9.5 20H4v-5.5z"/></svg></div><h3>Skin biopsies</h3><p>We biopsy wounds of unclear etiology and work directly with dermatologists to reach a definitive diagnosis.</p></div>
+      <div class="card reveal"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg></div><h3>Emergent derm consultations</h3><p>Urgent dermatology consultations at the bedside before residents need to be sent out to outside dermatology.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:20px">
+  <div class="wrap center">
+    <span class="eyebrow">Simple process</span>
+    <h2>Getting care is easy</h2>
+    <div class="grid steps" style="text-align:left">
+      <div class="step reveal"><h3>Reach out</h3><p>Facilities, physicians and nursing teams call or send a referral.</p></div>
+      <div class="step reveal"><h3>Assessment</h3><p>Our wound specialist evaluates the resident at the bedside.</p></div>
+      <div class="step reveal"><h3>Treatment plan</h3><p>We build a plan with the attending physician and start treatment on-site.</p></div>
+      <div class="step reveal"><h3>Healing &amp; follow-up</h3><p>Regular rounds, measurements and updates to your team until the wound closes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="about-visual reveal">
+      <svg width="62%" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="70" r="36" fill="#0f2a42"/><path d="M30 190c0-44 32-74 70-74s70 30 70 74z" fill="#45a7e0"/><rect x="88" y="132" width="24" height="40" rx="5" fill="#fff"/><rect x="80" y="140" width="40" height="24" rx="5" fill="#fff"/></svg>
+      <div class="badge"><b>Sharon Griesinger, PA-C</b><span>Wound Care Specialist</span></div>
+    </div>
+    <div>
+      <span class="eyebrow">About us</span>
+      <h2>Care that treats the whole person</h2>
+      <p class="lead">California Wound Experts is led by Sharon Griesinger, PA-C, a dedicated wound care specialist who brings advanced, bedside wound care directly to skilled nursing and long-term care facilities. We partner with facility physicians, nursing teams and dermatologists to diagnose complex wounds accurately, treat them aggressively, and keep residents out of the hospital.</p>
+      <ul class="checks">
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Dedicated PA-C wound care specialist</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Direct collaboration with physicians and dermatologists</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Fewer hospital transfers for residents</li>
+      </ul>
+      <a class="btn btn-teal" href="#contact">Talk to our team</a>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="area reveal">
+      <div>
+        <span class="eyebrow">Where we serve</span>
+        <h2>Serving facilities across California</h2>
+        <p class="lead">We partner with skilled nursing and long-term care facilities throughout California. Want to know if we cover your facility? Just ask.</p>
+        <div class="chips"><span>Skilled nursing facilities</span><span>Long-term care</span><span>Assisted living</span><span>Post-acute care</span><span>Facility physicians &amp; DONs</span></div>
+      </div>
+      <div class="center">
+        <svg viewBox="0 0 200 260" width="200" style="margin:0 auto" aria-label="California"><path d="M40 10h70l-2 70 70 100c6 10 4 20-4 26l-10 18c-4 8-12 10-20 10H120c-6-14-20-22-30-30-14-12-20-30-34-44C40 144 26 120 22 96 18 72 30 40 40 10z" fill="rgba(255,255,255,.16)" stroke="#7cc6f2" stroke-width="3" stroke-linejoin="round"/><circle cx="62" cy="120" r="7" fill="#e6308a"/><circle cx="62" cy="120" r="16" fill="none" stroke="#e6308a" stroke-width="2" opacity=".6"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Partner with us</h2>
+      <p class="lead">Call, email or send a request to set up wound care services for your facility.</p>
+      <div class="info">
+        <a href="tel:+19175860529"><span class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span><b>(917) 586-0529</b><small>Call or text</small></span></a>
+        <a href="mailto:info@californiawoundexperts.com"><span class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span><span><b>info@californiawoundexperts.com</b><small>We reply within one business day</small></span></a>
+        <div><span class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f6fae" stroke-width="2"><path d="M12 22s8-7.5 8-13a8 8 0 0 0-16 0c0 5.5 8 13 8 13z"/><circle cx="12" cy="9" r="3"/></svg></span><span><b>CaliforniaWoundExperts.com</b><small>Urgent G-tube replacement within 2–24 hours</small></span></div>
+      </div>
+    </div>
+    <form id="req">
+      <h3 style="font-size:1.4rem">Request services</h3>
+      <label>Name<input name="name" required></label>
+      <label>Phone<input name="phone" type="tel" required></label>
+      <label>I am a…<select name="who"><option>Skilled nursing / LTC facility</option><option>Physician</option><option>Family member</option><option>Other</option></select></label>
+      <label>How can we help?<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-primary" type="submit" style="justify-content:center;border:0;cursor:pointer">Send request</button>
+      <p class="note">Please don't include patient health information here. For emergencies, call 911.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">California Wound Experts</b><br>Specialized wound care for skilled nursing &amp; long-term care facilities</div>
+    <div><a href="tel:+19175860529">(917) 586-0529</a> · <a href="mailto:info@californiawoundexperts.com">info@californiawoundexperts.com</a></div>
+    <div>© <span id="y"></span> California Wound Experts. All rights reserved.</div>
+  </div>
+</footer>
+<a class="btn btn-primary mobile-call" href="tel:+19175860529">Call (917) 586-0529</a>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Form opens the visitor's email app, so no backend is needed on GitHub Pages.
+document.getElementById('req').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=`Name: ${f.get('name')}\nPhone: ${f.get('phone')}\nI am a: ${f.get('who')}\n\n${f.get('msg')}`;
+  location.href=`mailto:info@californiawoundexperts.com?subject=${encodeURIComponent('Service request from '+f.get('name'))}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
