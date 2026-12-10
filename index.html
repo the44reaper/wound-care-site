@@ -272,24 +272,38 @@ document.getElementById('y').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 // Form sends to the business inbox through FormSubmit (no backend, no email pop-up).
+// Tries a background send first; if that is slow or refused, falls back to a normal form post.
+const FS='https://formsubmit.co/info@californiawoundexperts.com';
 const form=document.getElementById('req'), statusEl=document.getElementById('form-status');
+const show=(msg,ok)=>{statusEl.style.color=ok?'#1f6fae':'#e6308a';statusEl.textContent=msg;statusEl.style.display='block';};
+if(new URLSearchParams(location.search).get('sent')==='1'){show("Thank you! Your request was sent. We'll be in touch shortly.",true);document.getElementById('contact').scrollIntoView();}
+function nativePost(data){
+  const f=document.createElement('form');f.method='POST';f.action=FS;f.style.display='none';
+  const add=(k,v)=>{const i=document.createElement('input');i.type='hidden';i.name=k;i.value=v;f.appendChild(i);};
+  Object.entries(data).forEach(([k,v])=>add(k,v));
+  add('_next',location.origin+location.pathname+'?sent=1#contact');
+  document.body.appendChild(f);f.submit();
+}
 form.addEventListener('submit',async e=>{
   e.preventDefault();
-  const btn=form.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Sending…';
   const f=new FormData(form);
   if(f.get('_honey')) return;
+  const btn=form.querySelector('button[type=submit]'); btn.disabled=true; btn.textContent='Sending…';
   const data={name:f.get('name'),phone:f.get('phone'),email:f.get('email'),'I am a':f.get('who'),message:f.get('msg'),
-    _subject:'Website service request from '+f.get('name'),_template:'table',_captcha:'false'};
-  data._replyto=f.get('email');
+    _subject:'Website service request from '+f.get('name'),_template:'table',_captcha:'false',_replyto:f.get('email')};
+  const ctrl=new AbortController(); const timer=setTimeout(()=>ctrl.abort(),10000);
   try{
-    const r=await fetch('https://formsubmit.co/ajax/info@californiawoundexperts.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
-    const j=await r.json();
-    if(!r.ok||String(j.success)!=='true') throw new Error(j.message||'failed');
-    form.reset(); statusEl.style.color='#1f6fae'; statusEl.textContent="Thank you! Your request was sent. We'll be in touch shortly.";
+    const r=await fetch(FS.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:ctrl.signal});
+    clearTimeout(timer);
+    const j=await r.json().catch(()=>({}));
+    if(r.ok&&String(j.success)==='true'){form.reset();show("Thank you! Your request was sent. We'll be in touch shortly.",true);btn.disabled=false;btn.textContent='Send request';return;}
+    throw new Error(j.message||'failed');
   }catch(err){
-    statusEl.style.color='#e6308a'; statusEl.textContent='Sorry, that didn\'t go through. Please call (917) 586-0529 or email info@californiawoundexperts.com.';
+    clearTimeout(timer);
+    show('Still sending, one moment…',true);
+    nativePost(data);
+    setTimeout(()=>{btn.disabled=false;btn.textContent='Send request';show('Sorry, that didn\'t go through. Please call (917) 586-0529 or email info@californiawoundexperts.com.',false);},15000);
   }
-  statusEl.style.display='block'; btn.disabled=false; btn.textContent='Send request';
 });
 </script>
 </body>
