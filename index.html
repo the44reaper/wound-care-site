@@ -249,7 +249,7 @@ footer a{color:#fff;text-decoration:none}
       <label>I am a…<select name="who"><option>Skilled nursing / LTC facility</option><option>Physician</option><option>Family member</option><option>Other</option></select></label>
       <label>How can we help?<textarea name="msg" rows="4"></textarea></label>
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <label>Email<input name="email" type="email"></label>
+      <label>Email<input name="email" type="email" required></label>
       <button class="btn btn-primary" type="submit" style="justify-content:center;border:0;cursor:pointer">Send request</button>
       <p id="form-status" role="status" style="font-weight:700;display:none"></p>
       <p class="note">Please don't include patient health information here. For emergencies, call 911.</p>
@@ -280,7 +280,7 @@ form.addEventListener('submit',async e=>{
   if(f.get('_honey')) return;
   const data={name:f.get('name'),phone:f.get('phone'),email:f.get('email'),'I am a':f.get('who'),message:f.get('msg'),
     _subject:'Website service request from '+f.get('name'),_template:'table',_captcha:'false'};
-  if(f.get('email')) data._replyto=f.get('email');
+  data._replyto=f.get('email');
   try{
     const r=await fetch('https://formsubmit.co/ajax/info@californiawoundexperts.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
     const j=await r.json();
